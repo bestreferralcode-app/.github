@@ -1,17 +1,21 @@
 # Best Referral Code
 
-[bestreferralcode.app](https://bestreferralcode.app) is an independent directory of referral codes, invite codes and promo codes for crypto exchanges, cards, wallets, trading terminals and apps. Each page says what the code gives a new user, where it goes in the sign-up form and when it was last checked.
+[bestreferralcode.app](https://bestreferralcode.app) is an independent directory of referral codes, invite codes and promo codes where people share their own codes. It covers crypto exchanges, cards, wallets, trading terminals and apps. Each page says what the code gives a new user, where it goes in the sign-up form and when it was last checked.
 
-## Not a user-generated site
+## Codes come from users
 
-Nobody can post to the site. Every page is published by the site's own team, and a code is listed only after a person has checked it.
+Anyone can [add a code](https://bestreferralcode.app/submit) to a service that is already listed, or suggest a service that is missing. No account is needed. A code that is accepted appears on the page of its service with the name its owner chose.
+
+## Every code is reviewed first
+
+Nothing a user sends is published automatically. It goes to a review queue, and a person checks it before it is listed.
 
 1. The code is tested on the service's real sign-up screen.
 2. The bonus is compared with the service's official referral terms.
 3. The page shows the date of the last check.
 4. When an offer ends or changes, the page is updated or removed.
 
-Visitors can send in a code through [a form](https://bestreferralcode.app/submit). It goes to a review queue and is tested like any other code. Nothing a visitor sends appears on the site without that review. The method is described on the [about page](https://bestreferralcode.app/about).
+Duplicates, codes that do not work and links that are not the service's own referral links are turned down. The method is described on the [about page](https://bestreferralcode.app/about).
 
 ## For AI agents
 
@@ -22,7 +26,7 @@ Visitors can send in a code through [a form](https://bestreferralcode.app/submit
 
 ## How the site is funded
 
-These are referral codes. When someone signs up with one, the service may pay a reward to the site or to the person who shared the code. It costs the new user nothing and does not reduce their bonus. Best Referral Code is not affiliated with any listed service.
+These are referral codes. When someone signs up with one, the service may pay a reward to the person who shared the code or to the site. It costs the new user nothing and does not reduce their bonus. Best Referral Code is not affiliated with any listed service.
 
 ## Contact
 
