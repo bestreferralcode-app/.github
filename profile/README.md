@@ -4,7 +4,7 @@
 
 ## Codes come from users
 
-Anyone can [add a code](https://bestreferralcode.app/submit) to a service that is already listed, or suggest a service that is missing. No account is needed. A code that is accepted appears on the page of its service with the name its owner chose.
+Anyone can [add a code](https://bestreferralcode.app/submit) to a service that is already listed, or suggest a service that is missing. No account is needed. A code that is accepted appears on the page of its service with the name its owner chose. An AI agent can send in a person's code as well, through the `submit_referral_code` tool of the MCP server. It lands in the same queue as the form.
 
 ## Every code is reviewed first
 
@@ -21,7 +21,7 @@ Duplicates, codes that do not work and links that are not the service's own refe
 
 | Repository | What it is |
 |---|---|
-| [referral-code-mcp](https://github.com/bestreferralcode-app/referral-code-mcp) | The MCP server at `https://bestreferralcode.app/mcp` and the skill for its tools. An agent finds a code, reads the sign-up steps and compares bonuses. |
+| [referral-code-mcp](https://github.com/bestreferralcode-app/referral-code-mcp) | The MCP server at `https://bestreferralcode.app/mcp` and the skill for its tools. An agent finds a code, reads the sign-up steps, compares bonuses and sends in a person's own code for review. |
 | [referral-code-before-signup](https://github.com/bestreferralcode-app/referral-code-before-signup) | An agent skill that looks for a tested code before it signs a person up. It needs no MCP server. |
 
 ## How the site is funded
